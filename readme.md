@@ -24,13 +24,13 @@ pip install -r requirements.txt
 
 ### QR Image Analyzer
 ```bash
-python qr_analyzer.py
+python main.py
 ```
 Place images in `QR_images/` folder. Displays decoded data and coordinates.
 
 ### Access Control System
 ```bash
-python access_control.py
+python main_webcam.py
 ```
 
 1. Create `whitelist.txt` with authorized user IDs (one per line)
@@ -41,11 +41,20 @@ Access attempts logged to `log.txt` in format: `user_id,timestamp`
 
 ## Configuration
 
+**In `main.py`:**
+- `input_dir`: Path to QR code images folder (default: `./QR_images`)
+
+**In `main_webcam.py`:**
 - `time_between_logs_th = 5`: Seconds between duplicate logs
-- `input_dir`: Path to QR code images folder
-- Update camera index if needed: `cv2.VideoCapture(0)`
+- `cv2.VideoCapture(0)`: Camera index (change if needed)
 
 ## Troubleshooting
 
 - **No detection**: Check lighting and zbar installation
 - **Webcam issues**: Try different camera index or remove `cv2.CAP_DSHOW` on non-Windows systems
+- **Module not found**: Ensure you installed requirements with `pip install -r requirements.txt`
+
+## Author
+
+**Syrine Hentati**
+- GitHub: [@syrinehentati](https://github.com/syrinehentati)
