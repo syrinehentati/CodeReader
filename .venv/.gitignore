@@ -1,0 +1,13 @@
+*# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Project specific
+log.txt
+QR_images/
+whitelist.txt
+
+# Virtual environment
+venv/
+env/
